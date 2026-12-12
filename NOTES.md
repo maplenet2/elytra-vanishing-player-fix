@@ -11,6 +11,7 @@ Read this before working on the mod. Update it at the end of every session (newe
 | Installed in | client `mods\` (copied 2026-12-10). Not needed on the server. |
 | Targets | Minecraft only: `PlayerRenderer.setupRotations`. No dependency on other mods. |
 | Compiled against | NeoForge 21.1.219 |
+| Repository | https://github.com/maplenet2/elytra-vanishing-player-fix (public, branch `main`) |
 
 ## Problem
 Players turn invisible while gliding (elytra, Iron's Spells Angel Wings). In a straight glide, rounding pushes the
@@ -35,7 +36,8 @@ Glide straight 15-20 s without moving the mouse, then search `latest.log` for `E
 - `require = 0` on the mixin: if another mod already replaced the `acos` call, skip rather than crash.
 
 ## Open issues / next steps
-- No git repository yet. Run `git init` in this folder before the next change.
+- None.
 
 ## Log
+- 2026-12-11: put under git and pushed to GitHub (first commit: 1.0.0 source).
 - 2026-12-11: moved to `mods\Elytra-Fix` during workspace reorganisation. NOTES.md created.
